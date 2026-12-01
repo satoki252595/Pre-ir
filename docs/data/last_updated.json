@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:06:16Z",
+  "generated_at": "2026-12-01T10:15:48Z",
   "schedule_count": 3058,
   "evaluated_count": 0,
   "screened_count": 0,
@@ -26,7 +26,7 @@
       "body_snippet": ""
     },
     "traders": {
-      "items": 402,
+      "items": 403,
       "error": null
     },
     "matsui": {
