@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T21:13:46Z",
-  "schedule_count": 3058,
+  "generated_at": "2026-12-04T10:51:31Z",
+  "schedule_count": 597,
   "evaluated_count": 0,
   "screened_count": 0,
   "schedule_primary_source": "jpx",
   "schedule_sources_results": {
     "jpx": {
-      "items": 3058,
+      "items": 597,
       "error": null
     },
     "nikkeiyosoku": {
@@ -26,7 +26,7 @@
       "body_snippet": ""
     },
     "traders": {
-      "items": 413,
+      "items": 422,
       "error": null
     },
     "matsui": {
@@ -36,7 +36,7 @@
   },
   "fundamentals_source": "irbank.net",
   "fundamentals_count": 0,
-  "fundamentals_failure_count": 218,
+  "fundamentals_failure_count": 246,
   "fundamentals_connectivity_error": {
     "source": "irbank.net",
     "status": 403,
