@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:51:31Z",
+  "generated_at": "2026-12-04T18:41:10Z",
   "schedule_count": 597,
   "evaluated_count": 0,
   "screened_count": 0,
@@ -26,12 +26,14 @@
       "body_snippet": ""
     },
     "traders": {
-      "items": 422,
+      "items": 411,
       "error": null
     },
     "matsui": {
-      "items": 12,
-      "error": null
+      "items": 0,
+      "error": "matsui: no rows parsed",
+      "http_status": null,
+      "body_snippet": ""
     }
   },
   "fundamentals_source": "irbank.net",
