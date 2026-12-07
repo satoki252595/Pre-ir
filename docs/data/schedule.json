@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T18:30:28Z",
+  "fetched_at": "2026-12-07T02:56:45Z",
   "primary_source": "jpx",
   "sources_results": {
     "jpx": {
@@ -7,7 +7,7 @@
       "error": null
     },
     "nikkeiyosoku": {
-      "items": 189,
+      "items": 227,
       "error": null
     },
     "kabutan": {
@@ -23,7 +23,7 @@
       "body_snippet": ""
     },
     "traders": {
-      "items": 411,
+      "items": 451,
       "error": null
     },
     "matsui": {
