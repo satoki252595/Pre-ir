@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T07:20:01Z",
+  "fetched_at": "2026-12-08T21:43:35Z",
   "primary_source": "jpx",
   "sources_results": {
     "jpx": {
@@ -23,11 +23,11 @@
       "body_snippet": ""
     },
     "traders": {
-      "items": 451,
+      "items": 450,
       "error": null
     },
     "matsui": {
-      "items": 9,
+      "items": 8,
       "error": null
     }
   },
