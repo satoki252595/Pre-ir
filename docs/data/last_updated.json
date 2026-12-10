@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:14:37Z",
+  "generated_at": "2026-12-10T00:34:37Z",
   "schedule_count": 597,
   "evaluated_count": 0,
   "screened_count": 0,
@@ -30,13 +30,13 @@
       "error": null
     },
     "matsui": {
-      "items": 8,
+      "items": 20,
       "error": null
     }
   },
   "fundamentals_source": "irbank.net",
   "fundamentals_count": 0,
-  "fundamentals_failure_count": 295,
+  "fundamentals_failure_count": 292,
   "fundamentals_connectivity_error": {
     "source": "irbank.net",
     "status": 403,

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T06:14:30Z",
+  "fetched_at": "2026-12-10T00:34:30Z",
   "primary_source": "jpx",
   "sources_results": {
     "jpx": {
@@ -27,7 +27,7 @@
       "error": null
     },
     "matsui": {
-      "items": 8,
+      "items": 20,
       "error": null
     }
   },
