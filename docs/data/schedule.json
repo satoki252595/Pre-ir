@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T09:19:38Z",
+  "fetched_at": "2026-12-14T01:33:13Z",
   "primary_source": "jpx",
   "sources_results": {
     "jpx": {
@@ -7,7 +7,7 @@
       "error": null
     },
     "nikkeiyosoku": {
-      "items": 228,
+      "items": 230,
       "error": null
     },
     "kabutan": {
@@ -27,10 +27,8 @@
       "error": null
     },
     "matsui": {
-      "items": 0,
-      "error": "matsui: no rows parsed",
-      "http_status": null,
-      "body_snippet": ""
+      "items": 20,
+      "error": null
     }
   },
   "count": 597,

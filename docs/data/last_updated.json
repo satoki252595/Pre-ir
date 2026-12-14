@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:19:44Z",
+  "generated_at": "2026-12-14T01:33:20Z",
   "schedule_count": 597,
   "evaluated_count": 0,
   "screened_count": 0,
@@ -10,7 +10,7 @@
       "error": null
     },
     "nikkeiyosoku": {
-      "items": 228,
+      "items": 230,
       "error": null
     },
     "kabutan": {
@@ -30,15 +30,13 @@
       "error": null
     },
     "matsui": {
-      "items": 0,
-      "error": "matsui: no rows parsed",
-      "http_status": null,
-      "body_snippet": ""
+      "items": 20,
+      "error": null
     }
   },
   "fundamentals_source": "irbank.net",
   "fundamentals_count": 0,
-  "fundamentals_failure_count": 281,
+  "fundamentals_failure_count": 294,
   "fundamentals_connectivity_error": {
     "source": "irbank.net",
     "status": 403,
