@@ -1,11 +1,258 @@
 {
-  "fetched_at": "2026-12-16T04:39:22Z",
+  "fetched_at": "2026-12-16T09:39:22Z",
   "count": 0,
   "failure_count": 400,
-  "connectivity_error": {
-    "source": "irbank.net",
-    "status": 403,
-    "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>403 ERROR</H1>\n<H2>The request could "
-  },
+  "failures": [
+    {
+      "code": "1840",
+      "error": "GET failed for https://irbank.net/1840/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "2301",
+      "error": "GET failed for https://irbank.net/2301/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "2978",
+      "error": "GET failed for https://irbank.net/2978/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3038",
+      "error": "GET failed for https://irbank.net/3038/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3134",
+      "error": "GET failed for https://irbank.net/3134/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3248",
+      "error": "GET failed for https://irbank.net/3248/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3418",
+      "error": "GET failed for https://irbank.net/3418/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3441",
+      "error": "GET failed for https://irbank.net/3441/results: HTTP 502",
+      "status": 502
+    },
+    {
+      "code": "3475",
+      "error": "GET failed for https://irbank.net/3475/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3539",
+      "error": "GET failed for https://irbank.net/3539/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3804",
+      "error": "GET failed for https://irbank.net/3804/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3921",
+      "error": "GET failed for https://irbank.net/3921/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3931",
+      "error": "GET failed for https://irbank.net/3931/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3974",
+      "error": "GET failed for https://irbank.net/3974/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4014",
+      "error": "GET failed for https://irbank.net/4014/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4446",
+      "error": "GET failed for https://irbank.net/4446/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4934",
+      "error": "GET failed for https://irbank.net/4934/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "5888",
+      "error": "GET failed for https://irbank.net/5888/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "6037",
+      "error": "GET failed for https://irbank.net/6037/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "7095",
+      "error": "GET failed for https://irbank.net/7095/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "7131",
+      "error": "GET failed for https://irbank.net/7131/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "7435",
+      "error": "GET failed for https://irbank.net/7435/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "7614",
+      "error": "GET failed for https://irbank.net/7614/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "8077",
+      "error": "GET failed for https://irbank.net/8077/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "8079",
+      "error": "GET failed for https://irbank.net/8079/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "8917",
+      "error": "GET failed for https://irbank.net/8917/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "9166",
+      "error": "GET failed for https://irbank.net/9166/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "9235",
+      "error": "GET failed for https://irbank.net/9235/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "9240",
+      "error": "GET failed for https://irbank.net/9240/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "9425",
+      "error": "GET failed for https://irbank.net/9425/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "1383",
+      "error": "GET failed for https://irbank.net/1383/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "1444",
+      "error": "GET failed for https://irbank.net/1444/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "2345",
+      "error": "GET failed for https://irbank.net/2345/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "2424",
+      "error": "GET failed for https://irbank.net/2424/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "2997",
+      "error": "GET failed for https://irbank.net/2997/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3070",
+      "error": "GET failed for https://irbank.net/3070/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3169",
+      "error": "GET failed for https://irbank.net/3169/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3195",
+      "error": "GET failed for https://irbank.net/3195/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3287",
+      "error": "GET failed for https://irbank.net/3287/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3309",
+      "error": "GET failed for https://irbank.net/3309/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3415",
+      "error": "GET failed for https://irbank.net/3415/results: HTTP 502",
+      "status": 502
+    },
+    {
+      "code": "3565",
+      "error": "GET failed for https://irbank.net/3565/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3665",
+      "error": "GET failed for https://irbank.net/3665/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3823",
+      "error": "GET failed for https://irbank.net/3823/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3955",
+      "error": "GET failed for https://irbank.net/3955/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "3988",
+      "error": "GET failed for https://irbank.net/3988/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4174",
+      "error": "GET failed for https://irbank.net/4174/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4194",
+      "error": "GET failed for https://irbank.net/4194/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4380",
+      "error": "GET failed for https://irbank.net/4380/forecast: HTTP 404",
+      "status": 404
+    },
+    {
+      "code": "4431",
+      "error": "GET failed for https://irbank.net/4431/forecast: HTTP 404",
+      "status": 404
+    }
+  ],
   "data": {}
 }
