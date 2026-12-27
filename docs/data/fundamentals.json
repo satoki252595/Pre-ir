@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-26T16:00:39Z",
+  "fetched_at": "2026-12-27T01:04:33Z",
   "count": 0,
-  "failure_count": 398,
+  "failure_count": 394,
   "connectivity_error": {
     "source": "irbank.net",
     "status": 403,
