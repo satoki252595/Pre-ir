@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:00:48Z",
+  "generated_at": "2026-12-31T17:42:01Z",
   "schedule_count": 612,
   "evaluated_count": 0,
   "screened_count": 0,
@@ -10,8 +10,10 @@
       "error": null
     },
     "nikkeiyosoku": {
-      "items": 236,
-      "error": null
+      "items": 0,
+      "error": "nikkeiyosoku: no rows parsed",
+      "http_status": null,
+      "body_snippet": ""
     },
     "kabutan": {
       "items": 0,
