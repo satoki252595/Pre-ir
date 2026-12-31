@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:27:14Z",
+  "generated_at": "2026-12-31T02:00:48Z",
   "schedule_count": 612,
   "evaluated_count": 0,
   "screened_count": 0,
@@ -38,7 +38,7 @@
   },
   "fundamentals_source": "irbank.net",
   "fundamentals_count": 0,
-  "fundamentals_failure_count": 381,
+  "fundamentals_failure_count": 372,
   "fundamentals_connectivity_error": {
     "source": "irbank.net",
     "status": 403,
