@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T02:16:22Z",
+  "fetched_at": "2027-01-01T17:56:09Z",
   "primary_source": "jpx",
   "sources_results": {
     "jpx": {
@@ -13,10 +13,8 @@
       "body_snippet": ""
     },
     "kabutan": {
-      "items": 0,
-      "error": "kabutan: no rows parsed",
-      "http_status": null,
-      "body_snippet": ""
+      "items": 1,
+      "error": null
     },
     "minkabu": {
       "items": 0,
